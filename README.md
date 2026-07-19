@@ -1,56 +1,63 @@
-# Welcome to your Expo app 👋
+# SocialSphere 📱✨
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern, high-performance full-stack mobile social media platform built with **React Native**, **Expo**, and **TypeScript**. This application demonstrates seamless user authentication, image storage optimizations, and real-time database CRUD architectures powered by a serverless **Supabase** backend.
 
-## Get started
+## 🚀 Key Features
 
-1. Install dependencies
+* **User Authentication:** Secure user sign-up, sign-in, and session persistence via **Supabase Auth**.
+* **Dynamic Feed System:** View, upload, and update media posts with structured text descriptions.
+* **Cloud Storage Bucket Integration:** Optimized image uploads and file hosting leveraging **Supabase Storage**.
+* **Instant Feed Refresh:** Robust database querying to instantly sync, replace, and update post timelines.
+* **Strict Type Safety:** Complete compile-time type-safety across components, state variables, and backend client configurations.
 
-   ```bash
-   npm install
-   ```
+## 📂 Architecture & Directory Structure
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+src/
+├── app/               # Expo Router pages, navigation stacks, and route configurations
+├── components/        # Reusable presentation layout UI blocks (PostCard, CustomButton)
+├── hooks/             # Custom React hooks managing auth and image pickers
+├── lib/
+│   └── supabase.ts    # Supabase Client initialization and token setup
+└── styles/            # Tailwind CSS (NativeWind) or shared global stylesheets
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🛠️ Tech Stack & Tooling
 
-### Other setup steps
+* **Frontend Framework:** React Native (Expo SDK 57)
+* **Language Layer:** TypeScript
+* **Backend-as-a-Service:** Supabase (PostgreSQL Database & Client Engine)
+* **Media Storage:** Supabase Storage Buckets
+* **Navigation Architecture:** Expo Router
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## 🏃‍♂️ Local Installation and Setup
 
-## Learn more
+Follow these steps to spin up the local development engine:
 
-To learn more about developing your project with Expo, look at the following resources:
+### 1. Clone the Repository
+```bash
+git clone https://github.com
+cd YOUR_REPOSITORY_NAME
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### 2. Install Dependencies
+```bash
+npm install
+```
 
-## Join the community
+### 3. Setup Your Local Environment File
+Create a file named exactly `.env` in the root folder and add your credentials:
+```env
+EXPO_PUBLIC_SUPABASE_URL=your_supabase_project_url
+EXPO_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
 
-Join our community of developers creating universal apps.
+### 4. Fire Up the Metro Bundler
+Launch the Metro development platform server:
+```bash
+npx expo start
+```
+*Press `a` to load on your connected Android device or Emulator via USB debugging.*
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📄 License
+This project is open-source and available under the [MIT License](LICENSE).
